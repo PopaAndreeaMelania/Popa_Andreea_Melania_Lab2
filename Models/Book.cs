@@ -22,5 +22,6 @@ namespace Popa_Andreea_Melania_Lab2.Models
         // Noua relație cu Author
         public int? AuthorID { get; set; }
         public Author? Author { get; set; }
+        public ICollection<BookCategory>? BookCategories { get; set; }
     }
 }
