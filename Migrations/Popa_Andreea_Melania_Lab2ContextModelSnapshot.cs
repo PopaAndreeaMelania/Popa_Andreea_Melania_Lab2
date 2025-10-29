@@ -40,7 +40,7 @@ namespace Popa_Andreea_Melania_Lab2.Migrations
 
                     b.HasKey("ID");
 
-                    b.ToTable("Author");
+                    b.ToTable("Author", (string)null);
                 });
 
             modelBuilder.Entity("Popa_Andreea_Melania_Lab2.Models.Book", b =>
@@ -73,7 +73,7 @@ namespace Popa_Andreea_Melania_Lab2.Migrations
 
                     b.HasIndex("PublisherID");
 
-                    b.ToTable("Book");
+                    b.ToTable("Book", (string)null);
                 });
 
             modelBuilder.Entity("Popa_Andreea_Melania_Lab2.Models.Publisher", b =>
@@ -90,7 +90,7 @@ namespace Popa_Andreea_Melania_Lab2.Migrations
 
                     b.HasKey("ID");
 
-                    b.ToTable("Publisher");
+                    b.ToTable("Publisher", (string)null);
                 });
 
             modelBuilder.Entity("Popa_Andreea_Melania_Lab2.Models.Book", b =>
