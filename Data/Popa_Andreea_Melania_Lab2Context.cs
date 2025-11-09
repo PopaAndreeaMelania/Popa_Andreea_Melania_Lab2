@@ -18,6 +18,8 @@ namespace Popa_Andreea_Melania_Lab2.Data
         public DbSet<Popa_Andreea_Melania_Lab2.Models.Publisher> Publisher { get; set; } = default!;
         public DbSet<Author> Author { get; set; } = default!;
         public DbSet<Popa_Andreea_Melania_Lab2.Models.Category> Category { get; set; } = default!;
+        public DbSet<Popa_Andreea_Melania_Lab2.Models.Member> Member { get; set; } = default!;
+        public DbSet<Popa_Andreea_Melania_Lab2.Models.Borrowing> Borrowing { get; set; } = default!;
 
     }
 }

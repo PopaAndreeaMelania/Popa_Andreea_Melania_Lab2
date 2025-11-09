@@ -24,5 +24,7 @@ namespace Popa_Andreea_Melania_Lab2.Models
         public Author? Author { get; set; }
         public ICollection<BookCategory>? BookCategories { get; set; }
 
+        public ICollection<Borrowing>? Borrowings { get; set; }
+
     }
 }
